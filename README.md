@@ -4,6 +4,18 @@
 
 ---
 
+## Tampilan Aplikasi
+
+![Dashboard BIOKAYA](assets/dashboard_screenshot.png)
+
+---
+
+## Desain Hardware — Kotak Panel IoT
+
+![Desain Hardware BIOKAYA](assets/hardware_design.png)
+
+---
+
 ## Tentang BIOKAYA
 
 **BIOKAYA** adalah aplikasi web berbasis IoT yang dirancang untuk memantau kinerja biodigester pada peternakan ayam secara real-time. Sistem mengintegrasikan sensor lapangan, komunikasi LoRaWAN, platform Antares, basis data, dashboard monitoring, dan modul rekomendasi operasional.
