@@ -6,13 +6,13 @@
 
 ## Tampilan Aplikasi
 
-![Dashboard BIOKAYA](assets/dashboard_screenshot.png)
+![Dashboard BIOKAYA](dashboard_screenshot.png)
 
 ---
 
 ## Desain Hardware — Kotak Panel IoT
 
-![Desain Hardware BIOKAYA](assets/hardware_design.png)
+![Desain Hardware BIOKAYA](hardware_design.png)
 
 ---
 
